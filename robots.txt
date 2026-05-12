@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sopetine.github.io/handbook-q5ih0g/sitemap.xml
